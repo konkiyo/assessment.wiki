@@ -13,3 +13,8 @@ Chrome でしか動作しません。
 **マークダウン**
 
 [ニコニコ動画](http://www.nicovideo.jp/)
+
+...
+function square(n){
+      return n*n}
+...
