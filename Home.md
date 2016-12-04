@@ -18,3 +18,9 @@ Chrome でしか動作しません。
 function square(n){
       return n*n}
 ...
+
+
+
+### 診断結果
+[こちら](Results)
+
